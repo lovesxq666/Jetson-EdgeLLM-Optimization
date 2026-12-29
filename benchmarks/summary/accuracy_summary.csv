@@ -1,0 +1,6 @@
+task,exact_outputs,requests,aligned_top1_match_pct,aligned_top10_overlap_pct,common_token_logprob_mae
+objective_logprobs10,12,12,100.0,100.0,0.006846464883210501
+text_logprobs0,5,8,,,
+text_logprobs10,5,8,99.50576606260296,99.81878088962108,0.010610399897917984
+visual_logprobs0,4,4,,,
+visual_logprobs10,4,4,100.0,99.66666666666667,0.008832948234225745

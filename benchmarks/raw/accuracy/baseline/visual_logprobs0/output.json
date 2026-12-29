@@ -1,0 +1,97 @@
+{
+    "input_file": "@ACCURACY_RUN@/inputs/visual.json",
+    "responses": [
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>请描述图片中的动物及其周围环境。<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "image": "@UPSTREAM@/examples/multimodal/pics/giant_panda.jpeg",
+                            "type": "image"
+                        },
+                        {
+                            "text": "请描述图片中的动物及其周围环境。",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "图片中有一只大熊猫，它正坐在地上，周围是绿色的竹叶。大熊猫的毛色主要是黑色和白色，它正用前爪抓着竹子。背景中可以看到一些木头和竹子，还有一些落叶。",
+            "request_idx": 0
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>请用中文描述这张图片，包括动物种类、外观和周围环境。<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "image": "@UPSTREAM@/examples/multimodal/pics/red_panda.jpeg",
+                            "type": "image"
+                        },
+                        {
+                            "text": "请用中文描述这张图片，包括动物种类、外观和周围环境。",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "这张图片展示了一只小熊猫。它有着黑色的身体和白色的耳朵，耳朵尖端是黑色的。它的脸部是白色的，鼻子是黑色的，嘴巴周围有白色的毛发。小熊猫正趴在一根木头上，木头的另一端是棕色的。背景中可以看到一些绿色的树叶。",
+            "request_idx": 1
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>请描述图片中的人物、动物及它们之间的关系。<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "image": "@UPSTREAM@/examples/multimodal/pics/woman_and_dog.jpeg",
+                            "type": "image"
+                        },
+                        {
+                            "text": "请描述图片中的人物、动物及它们之间的关系。",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "图片中，一位年轻女子坐在沙滩上，她的头发被扎成一个高高的马尾辫，穿着一件格子衬衫。她面带微笑，目光注视着她的狗。她的狗是一只金毛寻回犬，戴着一条蓝色的项圈，坐在她面前，伸出前爪，似乎在与她互动。",
+            "request_idx": 2
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>请描述这张图展示的主要内容和结构。<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "image": "@UPSTREAM@/examples/multimodal/pics/database_er.jpeg",
+                            "type": "image"
+                        },
+                        {
+                            "text": "请描述这张图展示的主要内容和结构。",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "这张图展示了一个关系模型，其中包含两个实体：学生（Student）和课程（Course）。图中的菱形（Diamond）表示一个二元关系，关系名称为“Enrolled in”。这个关系表示学生和课程之间的联系，意味着学生可以被课程所包含，或者课程可以被学生所选择。这种关系模型通常用于数据库设计，以表示实体之间的关联。",
+            "request_idx": 3
+        }
+    ]
+}

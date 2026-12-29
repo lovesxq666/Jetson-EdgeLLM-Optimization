@@ -1,0 +1,18 @@
+# R36 (release), REVISION: 4.7, GCID: 42132812, BOARD: generic, EABI: aarch64, DATE: Thu Sep 18 22:54:44 UTC 2025
+# KERNEL_VARIANT: oot
+TARGET_USERSPACE_LIB_DIR=nvidia
+TARGET_USERSPACE_LIB_DIR_PATH=usr/lib/aarch64-linux-gnu/nvidia
+
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2024 NVIDIA Corporation
+Built on Tue_Oct_29_23:53:06_PDT_2024
+Cuda compilation tools, release 12.6, V12.6.85
+Build cuda_12.6.r12.6/compiler.35059454_0
+
+BUILD_PYTHON_BINDINGS:BOOL=ON
+CMAKE_BUILD_TYPE:STRING=Release
+CUDA_CTK_VERSION:UNINITIALIZED=12.6
+EMBEDDED_TARGET:UNINITIALIZED=jetson-orin
+ENABLE_CUTE_DSL:STRING=fmha
+TRT_PACKAGE_DIR:UNINITIALIZED=/usr
+

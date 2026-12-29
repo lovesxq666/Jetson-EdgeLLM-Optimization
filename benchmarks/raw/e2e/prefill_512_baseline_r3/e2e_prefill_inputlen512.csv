@@ -1,0 +1,2 @@
+mode,batch_size,osl,e2e_time_ms,per_token_ms,throughput_tps,input_len
+prefill,1,1,277.9301,0.5428,1842.1899,512

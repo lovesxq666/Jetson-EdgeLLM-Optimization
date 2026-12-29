@@ -1,0 +1,111 @@
+{
+  "batch_size": 1,
+  "temperature": 0.0,
+  "max_generate_length": 128,
+  "requests": [
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "请用中文介绍一下什么是边缘人工智能，并说明它的三个主要优势。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Explain the difference between CPU and GPU in simple English."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "计算37乘以24等于多少，并给出计算过程。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "请用Python编写一个二分查找函数。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "所有猫都是动物，小白是一只猫，请问小白是不是动物？为什么？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "请解释大语言模型中KV Cache的作用。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "一个带机械爪的移动机器人需要抓取桌上的红色物体并放入指定区域，请给出合理的任务执行步骤。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Translate into English: 边缘计算能够降低数据传输延迟。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

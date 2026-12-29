@@ -1,0 +1,6 @@
+gpu_time_pct,total_ns,instances,avg_ns,median_ns,min_ns,max_ns,stddev_ns,kernel
+66.3,215169184,3276,65680.5,27296.0,6912,154464,56262.9,"void trt_edgellm::kernel::gemv_kernel<(int)2, (int)1, (int)256, (int)128>(const __half *, const unsigned int *, const __half *, __half *, int, int)"
+38.9,128578656,936,137370.4,137408.0,131936,146720,1925.7,"void trt_edgellm::kernel::opt_gate_up::gemv_kernel<(int)2, (int)1, (int)256, (int)128>(const __half *, const unsigned int *, const __half *, __half *, int, int)"
+17.8,58743904,468,125521.2,125344.0,123456,142752,1815.9,"void trt_edgellm::kernel::opt_down::gemv_kernel<(int)2, (int)1, (int)512, (int)128>(const __half *, const unsigned int *, const __half *, __half *, int, int)"
+7.7,25421920,936,27160.2,27040.0,25952,34368,875.8,"void trt_edgellm::kernel::opt_q_o::gemv_kernel<(int)2, (int)1, (int)128, (int)128>(const __half *, const unsigned int *, const __half *, __half *, int, int)"
+2.2,7141152,936,7629.4,7488.0,6496,9888,641.6,"void trt_edgellm::kernel::opt_k_v::gemv_kernel<(int)2, (int)1, (int)128, (int)128>(const __half *, const unsigned int *, const __half *, __half *, int, int)"

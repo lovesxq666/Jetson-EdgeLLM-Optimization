@@ -1,0 +1,157 @@
+{
+    "input_file": "@ACCURACY_RUN@/inputs/text.json",
+    "responses": [
+        {
+            "batch_idx": 0,
+            "finish_reason": "max-length",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n请用中文介绍一下什么是边缘人工智能，并说明它的三个主要优势。<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "请用中文介绍一下什么是边缘人工智能，并说明它的三个主要优势。",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "边缘人工智能是一种人工智能技术，它将人工智能算法和模型部署在设备上，而不是在云端。这种技术可以减少数据传输延迟，提高数据处理速度，并降低网络带宽和存储成本。\n\n边缘人工智能的主要优势包括：\n\n1. 降低延迟：将人工智能算法和模型部署在设备上，可以减少数据传输延迟，提高数据处理速度，从而实现更快的响应时间。\n\n2. 提高数据处理速度：将人工智能算法和模型部署在设备上，可以减少数据传输延迟，从而提高数据处理速度，从而实现更快的响应时间。\n\n3. 降低网络带宽和存储",
+            "request_idx": 0
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "max-length",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain the difference between CPU and GPU in simple English.<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "Explain the difference between CPU and GPU in simple English.",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "Sure, I can explain the difference between CPU and GPU in simple English.\n\nCPU stands for Central Processing Unit, which is the brain of a computer. It is responsible for executing instructions and performing calculations. The CPU is the main component of a computer's processing system and is used to control and coordinate the activities of other components.\n\nGPU stands for Graphics Processing Unit, which is a specialized type of processor designed to handle graphical tasks. GPUs are used to render images and videos, and they are often used in gaming, video editing, and other applications that require high-performance graphics processing.\n\nThe main difference between CPU and GPU is that the CPU is designed",
+            "request_idx": 1
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "max-length",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n计算37乘以24等于多少，并给出计算过程。<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "计算37乘以24等于多少，并给出计算过程。",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "计算37乘以24等于多少，我们可以使用乘法的基本原理来解决这个问题。乘法的基本原理是将一个数乘以另一个数，结果是将这个数加到自己上，直到加到另一个数的次数。\n\n所以，37乘以24的结果是：\n\n37 + 37 + 37 + 37 + 37 + 37 + 37 + 37 + 37 + 37 + 37 + 37 + 37 + 37 + 37 + 37 + 37",
+            "request_idx": 2
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "max-length",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n请用Python编写一个二分查找函数。<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "请用Python编写一个二分查找函数。",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "当然，以下是一个简单的二分查找函数的Python实现：\n\n```python\ndef binary_search(arr, target):\n    low = 0\n    high = len(arr) - 1\n    mid = 0\n\n    while low <= high:\n        mid = (high + low) // 2\n\n        if arr[mid] < target:\n            low = mid + 1\n        elif arr[mid] > target:\n            high = mid - 1\n        else:\n            return mid\n\n    return -1\n```\n\n这个函数接受一个已排序的数组和一个目标值。它首先检查目标值是否",
+            "request_idx": 3
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n所有猫都是动物，小白是一只猫，请问小白是不是动物？为什么？<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "所有猫都是动物，小白是一只猫，请问小白是不是动物？为什么？",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "是的，小白是一只动物。因为小白是一只猫，而所有猫都是动物。",
+            "request_idx": 4
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "max-length",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n请解释大语言模型中KV Cache的作用。<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "请解释大语言模型中KV Cache的作用。",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "在大语言模型中，KV Cache是一种用于加速模型训练和推理的缓存机制。KV Cache的全称是Key-Value Cache，它是一种存储键值对的缓存机制，其中键和值分别存储在不同的存储位置。\n\n在大语言模型中，KV Cache的主要作用是加速模型的训练和推理过程。在训练过程中，模型需要多次访问大量的数据，而KV Cache可以将这些数据存储在缓存中，从而减少模型对数据的访问次数，提高训练速度。在推理过程中，模型需要多次访问大量的数据，而KV Cache可以将这些数据存储",
+            "request_idx": 5
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "max-length",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n一个带机械爪的移动机器人需要抓取桌上的红色物体并放入指定区域，请给出合理的任务执行步骤。<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "一个带机械爪的移动机器人需要抓取桌上的红色物体并放入指定区域，请给出合理的任务执行步骤。",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "1. 触摸检测：机器人首先需要通过触觉传感器检测到桌上的红色物体。这可以通过机器人的机械爪来实现，当机械爪接触到物体时，触觉传感器会触发。\n\n2. 机械抓取：一旦机器人检测到红色物体，它将使用机械爪来抓取物体。这个过程可能需要一些时间，因为机械爪需要时间来定位和抓取物体。\n\n3. 移动：一旦机器人成功抓取了红色物体，它将使用机械爪来移动物体。这可能需要机器人移动到指定的区域，这可能需要一些时间，因为机器人",
+            "request_idx": 6
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nTranslate into English: 边缘计算能够降低数据传输延迟。<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "Translate into English: 边缘计算能够降低数据传输延迟。",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "Edge computing can reduce data transmission latency.",
+            "request_idx": 7
+        }
+    ]
+}

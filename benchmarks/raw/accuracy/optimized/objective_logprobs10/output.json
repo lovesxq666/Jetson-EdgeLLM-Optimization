@@ -1,0 +1,3980 @@
+{
+    "input_file": "@ACCURACY_RUN@/inputs/objective.json",
+    "responses": [
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n只输出整数：37乘以24等于多少？<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "logprobs": [
+                [
+                    {
+                        "bytes": [
+                            56
+                        ],
+                        "logprob": -0.731091320514679,
+                        "token": "8",
+                        "token_id": 23
+                    },
+                    {
+                        "bytes": [
+                            51
+                        ],
+                        "logprob": -1.2935912609100342,
+                        "token": "3",
+                        "token_id": 18
+                    },
+                    {
+                        "bytes": [
+                            57
+                        ],
+                        "logprob": -1.6060912609100342,
+                        "token": "9",
+                        "token_id": 24
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -4.996716499328613,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -5.684216499328613,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            53
+                        ],
+                        "logprob": -6.137341499328613,
+                        "token": "5",
+                        "token_id": 20
+                    },
+                    {
+                        "bytes": [
+                            55
+                        ],
+                        "logprob": -6.168591499328613,
+                        "token": "7",
+                        "token_id": 22
+                    },
+                    {
+                        "bytes": [
+                            232,
+                            167,
+                            163
+                        ],
+                        "logprob": -6.168591499328613,
+                        "token": "解",
+                        "token_id": 49238
+                    },
+                    {
+                        "bytes": [
+                            36,
+                            36
+                        ],
+                        "logprob": -6.277966499328613,
+                        "token": "$$",
+                        "token_id": 14085
+                    },
+                    {
+                        "bytes": [
+                            52
+                        ],
+                        "logprob": -6.293591499328613,
+                        "token": "4",
+                        "token_id": 19
+                    }
+                ],
+                [
+                    {
+                        "bytes": [
+                            56
+                        ],
+                        "logprob": -0.003385176183655858,
+                        "token": "8",
+                        "token_id": 23
+                    },
+                    {
+                        "bytes": [
+                            54
+                        ],
+                        "logprob": -6.815885066986084,
+                        "token": "6",
+                        "token_id": 21
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -6.956510066986084,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            53
+                        ],
+                        "logprob": -7.800260066986084,
+                        "token": "5",
+                        "token_id": 20
+                    },
+                    {
+                        "bytes": [
+                            57
+                        ],
+                        "logprob": -8.019010543823242,
+                        "token": "9",
+                        "token_id": 24
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -8.581510543823242,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            52
+                        ],
+                        "logprob": -8.956510543823242,
+                        "token": "4",
+                        "token_id": 19
+                    },
+                    {
+                        "bytes": [
+                            55
+                        ],
+                        "logprob": -9.409635543823242,
+                        "token": "7",
+                        "token_id": 22
+                    },
+                    {
+                        "bytes": [
+                            44
+                        ],
+                        "logprob": -10.034635543823242,
+                        "token": ",",
+                        "token_id": 11
+                    },
+                    {
+                        "bytes": [
+                            239,
+                            188,
+                            140
+                        ],
+                        "logprob": -10.503385543823242,
+                        "token": "，",
+                        "token_id": 3837
+                    }
+                ],
+                [
+                    {
+                        "bytes": [
+                            56
+                        ],
+                        "logprob": -0.0024744702968746424,
+                        "token": "8",
+                        "token_id": 23
+                    },
+                    {
+                        "bytes": [],
+                        "logprob": -7.393099308013916,
+                        "token": "",
+                        "token_id": 151645
+                    },
+                    {
+                        "bytes": [
+                            52
+                        ],
+                        "logprob": -7.518099308013916,
+                        "token": "4",
+                        "token_id": 19
+                    },
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -8.205599784851074,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            54
+                        ],
+                        "logprob": -8.533724784851074,
+                        "token": "6",
+                        "token_id": 21
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -8.564974784851074,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            57
+                        ],
+                        "logprob": -8.580599784851074,
+                        "token": "9",
+                        "token_id": 24
+                    },
+                    {
+                        "bytes": [
+                            55
+                        ],
+                        "logprob": -8.721224784851074,
+                        "token": "7",
+                        "token_id": 22
+                    },
+                    {
+                        "bytes": [
+                            53
+                        ],
+                        "logprob": -9.299349784851074,
+                        "token": "5",
+                        "token_id": 20
+                    },
+                    {
+                        "bytes": [
+                            51
+                        ],
+                        "logprob": -9.986849784851074,
+                        "token": "3",
+                        "token_id": 18
+                    }
+                ],
+                [
+                    {
+                        "bytes": [],
+                        "logprob": -0.006980936974287033,
+                        "token": "",
+                        "token_id": 151645
+                    },
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            130
+                        ],
+                        "logprob": -5.131980895996094,
+                        "token": "。",
+                        "token_id": 1773
+                    },
+                    {
+                        "bytes": [
+                            46
+                        ],
+                        "logprob": -7.569480895996094,
+                        "token": ".",
+                        "token_id": 13
+                    },
+                    {
+                        "bytes": [
+                            56
+                        ],
+                        "logprob": -10.210105895996094,
+                        "token": "8",
+                        "token_id": 23
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -10.366355895996094,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            239,
+                            188,
+                            136
+                        ],
+                        "logprob": -10.444480895996094,
+                        "token": "（",
+                        "token_id": 9909
+                    },
+                    {
+                        "bytes": [
+                            10,
+                            10
+                        ],
+                        "logprob": -10.522605895996094,
+                        "token": "\n\n",
+                        "token_id": 271
+                    },
+                    {
+                        "bytes": [
+                            32
+                        ],
+                        "logprob": -10.522605895996094,
+                        "token": " ",
+                        "token_id": 220
+                    },
+                    {
+                        "bytes": [
+                            239,
+                            188,
+                            155
+                        ],
+                        "logprob": -10.725730895996094,
+                        "token": "；",
+                        "token_id": 24968
+                    },
+                    {
+                        "bytes": [
+                            230,
+                            149,
+                            180
+                        ],
+                        "logprob": -11.131980895996094,
+                        "token": "整",
+                        "token_id": 63431
+                    }
+                ]
+            ],
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "只输出整数：37乘以24等于多少？",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "888",
+            "request_idx": 0
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n只输出整数：144除以12等于多少？<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "logprobs": [
+                [
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -0.018639041110873222,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            54
+                        ],
+                        "logprob": -6.268639087677002,
+                        "token": "6",
+                        "token_id": 21
+                    },
+                    {
+                        "bytes": [
+                            52
+                        ],
+                        "logprob": -6.612389087677002,
+                        "token": "4",
+                        "token_id": 19
+                    },
+                    {
+                        "bytes": [
+                            231,
+                            173,
+                            137,
+                            228,
+                            186,
+                            142
+                        ],
+                        "logprob": -6.768639087677002,
+                        "token": "等于",
+                        "token_id": 107106
+                    },
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -6.768639087677002,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            231,
+                            187,
+                            147,
+                            230,
+                            158,
+                            156
+                        ],
+                        "logprob": -6.924889087677002,
+                        "token": "结果",
+                        "token_id": 59151
+                    },
+                    {
+                        "bytes": [
+                            232,
+                            167,
+                            163
+                        ],
+                        "logprob": -7.253014087677002,
+                        "token": "解",
+                        "token_id": 49238
+                    },
+                    {
+                        "bytes": [
+                            51
+                        ],
+                        "logprob": -7.268639087677002,
+                        "token": "3",
+                        "token_id": 18
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            141,
+                            129,
+                            228,
+                            186,
+                            140
+                        ],
+                        "logprob": -7.815514087677002,
+                        "token": "十二",
+                        "token_id": 101301
+                    },
+                    {
+                        "bytes": [
+                            231,
+                            173,
+                            148,
+                            230,
+                            161,
+                            136
+                        ],
+                        "logprob": -8.049888610839844,
+                        "token": "答案",
+                        "token_id": 102349
+                    }
+                ],
+                [
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -0.034876205027103424,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            52
+                        ],
+                        "logprob": -3.4567511081695557,
+                        "token": "4",
+                        "token_id": 19
+                    },
+                    {
+                        "bytes": [
+                            46
+                        ],
+                        "logprob": -6.581751346588135,
+                        "token": ".",
+                        "token_id": 13
+                    },
+                    {
+                        "bytes": [
+                            51
+                        ],
+                        "logprob": -7.988001346588135,
+                        "token": "3",
+                        "token_id": 18
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -8.128625869750977,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -8.503625869750977,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            54
+                        ],
+                        "logprob": -8.878625869750977,
+                        "token": "6",
+                        "token_id": 21
+                    },
+                    {
+                        "bytes": [
+                            56
+                        ],
+                        "logprob": -9.909875869750977,
+                        "token": "8",
+                        "token_id": 23
+                    },
+                    {
+                        "bytes": [
+                            57
+                        ],
+                        "logprob": -10.644250869750977,
+                        "token": "9",
+                        "token_id": 24
+                    },
+                    {
+                        "bytes": [
+                            10
+                        ],
+                        "logprob": -10.675500869750977,
+                        "token": "\n",
+                        "token_id": 198
+                    }
+                ],
+                [
+                    {
+                        "bytes": [],
+                        "logprob": -0.021053988486528397,
+                        "token": "",
+                        "token_id": 151645
+                    },
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            130
+                        ],
+                        "logprob": -4.021053791046143,
+                        "token": "。",
+                        "token_id": 1773
+                    },
+                    {
+                        "bytes": [
+                            46
+                        ],
+                        "logprob": -6.630428791046143,
+                        "token": ".",
+                        "token_id": 13
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            227,
+                            128,
+                            130
+                        ],
+                        "logprob": -9.2554292678833,
+                        "token": " 。",
+                        "token_id": 59133
+                    },
+                    {
+                        "bytes": [
+                            32
+                        ],
+                        "logprob": -9.4585542678833,
+                        "token": " ",
+                        "token_id": 220
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            230,
+                            152,
+                            175
+                        ],
+                        "logprob": -9.6304292678833,
+                        "token": " 是",
+                        "token_id": 54851
+                    },
+                    {
+                        "bytes": [
+                            231,
+                            154,
+                            132
+                        ],
+                        "logprob": -9.7710542678833,
+                        "token": "的",
+                        "token_id": 9370
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            32
+                        ],
+                        "logprob": -9.8960542678833,
+                        "token": "  ",
+                        "token_id": 256
+                    },
+                    {
+                        "bytes": [
+                            239,
+                            188,
+                            155
+                        ],
+                        "logprob": -10.0679292678833,
+                        "token": "；",
+                        "token_id": 24968
+                    },
+                    {
+                        "bytes": [
+                            10,
+                            10
+                        ],
+                        "logprob": -10.1304292678833,
+                        "token": "\n\n",
+                        "token_id": 271
+                    }
+                ]
+            ],
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "只输出整数：144除以12等于多少？",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "12",
+            "request_idx": 1
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n只输出整数：17加28等于多少？<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "logprobs": [
+                [
+                    {
+                        "bytes": [
+                            52
+                        ],
+                        "logprob": -0.2036236822605133,
+                        "token": "4",
+                        "token_id": 19
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -1.906748652458191,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            51
+                        ],
+                        "logprob": -4.7192487716674805,
+                        "token": "3",
+                        "token_id": 18
+                    },
+                    {
+                        "bytes": [
+                            231,
+                            187,
+                            147,
+                            230,
+                            158,
+                            156
+                        ],
+                        "logprob": -5.7348737716674805,
+                        "token": "结果",
+                        "token_id": 59151
+                    },
+                    {
+                        "bytes": [
+                            36,
+                            36
+                        ],
+                        "logprob": -6.5629987716674805,
+                        "token": "$$",
+                        "token_id": 14085
+                    },
+                    {
+                        "bytes": [
+                            92,
+                            40
+                        ],
+                        "logprob": -6.6254987716674805,
+                        "token": "\\(",
+                        "token_id": 44292
+                    },
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -6.6411237716674805,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            155,
+                            155
+                        ],
+                        "logprob": -6.9692487716674805,
+                        "token": "四",
+                        "token_id": 63703
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            176,
+                            134
+                        ],
+                        "logprob": -6.9848737716674805,
+                        "token": "将",
+                        "token_id": 44063
+                    },
+                    {
+                        "bytes": [
+                            231,
+                            174,
+                            151
+                        ],
+                        "logprob": -7.0942487716674805,
+                        "token": "算",
+                        "token_id": 69103
+                    }
+                ],
+                [
+                    {
+                        "bytes": [
+                            53
+                        ],
+                        "logprob": -0.001719327294267714,
+                        "token": "5",
+                        "token_id": 20
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -7.6110944747924805,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            54
+                        ],
+                        "logprob": -7.7517194747924805,
+                        "token": "6",
+                        "token_id": 21
+                    },
+                    {
+                        "bytes": [
+                            52
+                        ],
+                        "logprob": -8.20484447479248,
+                        "token": "4",
+                        "token_id": 19
+                    },
+                    {
+                        "bytes": [
+                            51
+                        ],
+                        "logprob": -8.50171947479248,
+                        "token": "3",
+                        "token_id": 18
+                    },
+                    {
+                        "bytes": [
+                            55
+                        ],
+                        "logprob": -8.64234447479248,
+                        "token": "7",
+                        "token_id": 22
+                    },
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -10.03296947479248,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -10.29859447479248,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            57
+                        ],
+                        "logprob": -10.45484447479248,
+                        "token": "9",
+                        "token_id": 24
+                    },
+                    {
+                        "bytes": [
+                            56
+                        ],
+                        "logprob": -10.64234447479248,
+                        "token": "8",
+                        "token_id": 23
+                    }
+                ],
+                [
+                    {
+                        "bytes": [],
+                        "logprob": -0.004592588171362877,
+                        "token": "",
+                        "token_id": 151645
+                    },
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            130
+                        ],
+                        "logprob": -5.520217418670654,
+                        "token": "。",
+                        "token_id": 1773
+                    },
+                    {
+                        "bytes": [
+                            46
+                        ],
+                        "logprob": -8.035842895507813,
+                        "token": ".",
+                        "token_id": 13
+                    },
+                    {
+                        "bytes": [
+                            10,
+                            10
+                        ],
+                        "logprob": -10.129592895507813,
+                        "token": "\n\n",
+                        "token_id": 271
+                    },
+                    {
+                        "bytes": [
+                            239,
+                            188,
+                            136
+                        ],
+                        "logprob": -10.785842895507813,
+                        "token": "（",
+                        "token_id": 9909
+                    },
+                    {
+                        "bytes": [
+                            10
+                        ],
+                        "logprob": -11.395217895507813,
+                        "token": "\n",
+                        "token_id": 198
+                    },
+                    {
+                        "bytes": [
+                            231,
+                            173,
+                            137,
+                            228,
+                            186,
+                            142
+                        ],
+                        "logprob": -11.410842895507813,
+                        "token": "等于",
+                        "token_id": 107106
+                    },
+                    {
+                        "bytes": [
+                            239,
+                            188,
+                            140
+                        ],
+                        "logprob": -11.770217895507813,
+                        "token": "，",
+                        "token_id": 3837
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -11.817092895507813,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            239,
+                            188,
+                            155
+                        ],
+                        "logprob": -11.863967895507813,
+                        "token": "；",
+                        "token_id": 24968
+                    }
+                ]
+            ],
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "只输出整数：17加28等于多少？",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "45",
+            "request_idx": 2
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n只输出整数：81的算术平方根是多少？<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "logprobs": [
+                [
+                    {
+                        "bytes": [
+                            57
+                        ],
+                        "logprob": -0.4370405077934265,
+                        "token": "9",
+                        "token_id": 24
+                    },
+                    {
+                        "bytes": [
+                            56
+                        ],
+                        "logprob": -1.3589155673980713,
+                        "token": "8",
+                        "token_id": 23
+                    },
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -3.4370405673980713,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            54
+                        ],
+                        "logprob": -4.483915328979492,
+                        "token": "6",
+                        "token_id": 21
+                    },
+                    {
+                        "bytes": [
+                            51
+                        ],
+                        "logprob": -5.296415328979492,
+                        "token": "3",
+                        "token_id": 18
+                    },
+                    {
+                        "bytes": [
+                            232,
+                            175,
+                            165
+                        ],
+                        "logprob": -5.796415328979492,
+                        "token": "该",
+                        "token_id": 75882
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -5.827665328979492,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -6.108915328979492,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            52
+                        ],
+                        "logprob": -6.155790328979492,
+                        "token": "4",
+                        "token_id": 19
+                    },
+                    {
+                        "bytes": [
+                            36,
+                            36
+                        ],
+                        "logprob": -6.327665328979492,
+                        "token": "$$",
+                        "token_id": 14085
+                    }
+                ],
+                [
+                    {
+                        "bytes": [],
+                        "logprob": -0.0024489001370966434,
+                        "token": "",
+                        "token_id": 151645
+                    },
+                    {
+                        "bytes": [
+                            46
+                        ],
+                        "logprob": -6.658699035644531,
+                        "token": ".",
+                        "token_id": 13
+                    },
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            130
+                        ],
+                        "logprob": -7.518074035644531,
+                        "token": "。",
+                        "token_id": 1773
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -9.689949035644531,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            57
+                        ],
+                        "logprob": -9.939949035644531,
+                        "token": "9",
+                        "token_id": 24
+                    },
+                    {
+                        "bytes": [
+                            10,
+                            10
+                        ],
+                        "logprob": -9.986824035644531,
+                        "token": "\n\n",
+                        "token_id": 271
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -10.221199035644531,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            230,
+                            136,
+                            150
+                        ],
+                        "logprob": -10.283699035644531,
+                        "token": "或",
+                        "token_id": 57191
+                    },
+                    {
+                        "bytes": [
+                            231,
+                            154,
+                            132
+                        ],
+                        "logprob": -10.596199035644531,
+                        "token": "的",
+                        "token_id": 9370
+                    },
+                    {
+                        "bytes": [
+                            47
+                        ],
+                        "logprob": -10.814949035644531,
+                        "token": "/",
+                        "token_id": 14
+                    }
+                ]
+            ],
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "只输出整数：81的算术平方根是多少？",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "9",
+            "request_idx": 3
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n只输出整数：二进制1010对应的十进制数是多少？<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "logprobs": [
+                [
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -0.8715493083000183,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -1.340299367904663,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            52
+                        ],
+                        "logprob": -2.168424367904663,
+                        "token": "4",
+                        "token_id": 19
+                    },
+                    {
+                        "bytes": [
+                            228,
+                            186,
+                            140
+                        ],
+                        "logprob": -3.184049367904663,
+                        "token": "二",
+                        "token_id": 40820
+                    },
+                    {
+                        "bytes": [
+                            56
+                        ],
+                        "logprob": -3.387174367904663,
+                        "token": "8",
+                        "token_id": 23
+                    },
+                    {
+                        "bytes": [
+                            53
+                        ],
+                        "logprob": -3.418424367904663,
+                        "token": "5",
+                        "token_id": 20
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            141,
+                            129
+                        ],
+                        "logprob": -3.855924367904663,
+                        "token": "十",
+                        "token_id": 94498
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            176,
+                            134
+                        ],
+                        "logprob": -5.480924129486084,
+                        "token": "将",
+                        "token_id": 44063
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            141,
+                            129,
+                            229,
+                            133,
+                            173
+                        ],
+                        "logprob": -5.527799129486084,
+                        "token": "十六",
+                        "token_id": 102853
+                    },
+                    {
+                        "bytes": [
+                            232,
+                            167,
+                            163
+                        ],
+                        "logprob": -5.605924129486084,
+                        "token": "解",
+                        "token_id": 49238
+                    }
+                ],
+                [
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -0.9019027948379517,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -1.7144027948379517,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            54
+                        ],
+                        "logprob": -1.8081527948379517,
+                        "token": "6",
+                        "token_id": 21
+                    },
+                    {
+                        "bytes": [],
+                        "logprob": -2.401902675628662,
+                        "token": "",
+                        "token_id": 151645
+                    },
+                    {
+                        "bytes": [
+                            52
+                        ],
+                        "logprob": -2.464402675628662,
+                        "token": "4",
+                        "token_id": 19
+                    },
+                    {
+                        "bytes": [
+                            46
+                        ],
+                        "logprob": -4.042527675628662,
+                        "token": ".",
+                        "token_id": 13
+                    },
+                    {
+                        "bytes": [
+                            56
+                        ],
+                        "logprob": -4.308152675628662,
+                        "token": "8",
+                        "token_id": 23
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -4.776902675628662,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            53
+                        ],
+                        "logprob": -5.589402675628662,
+                        "token": "5",
+                        "token_id": 20
+                    },
+                    {
+                        "bytes": [
+                            194,
+                            178
+                        ],
+                        "logprob": -5.745652675628662,
+                        "token": "²",
+                        "token_id": 29456
+                    }
+                ],
+                [
+                    {
+                        "bytes": [],
+                        "logprob": -0.004118769429624081,
+                        "token": "",
+                        "token_id": 151645
+                    },
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            130
+                        ],
+                        "logprob": -6.300993919372559,
+                        "token": "。",
+                        "token_id": 1773
+                    },
+                    {
+                        "bytes": [
+                            46
+                        ],
+                        "logprob": -7.066618919372559,
+                        "token": ".",
+                        "token_id": 13
+                    },
+                    {
+                        "bytes": [
+                            10,
+                            10
+                        ],
+                        "logprob": -8.629118919372559,
+                        "token": "\n\n",
+                        "token_id": 271
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -8.957243919372559,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            239,
+                            188,
+                            155
+                        ],
+                        "logprob": -8.988493919372559,
+                        "token": "；",
+                        "token_id": 24968
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -9.035368919372559,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -9.269743919372559,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            32
+                        ],
+                        "logprob": -9.300993919372559,
+                        "token": " ",
+                        "token_id": 220
+                    },
+                    {
+                        "bytes": [
+                            53
+                        ],
+                        "logprob": -9.457243919372559,
+                        "token": "5",
+                        "token_id": 20
+                    }
+                ]
+            ],
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "只输出整数：二进制1010对应的十进制数是多少？",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "22",
+            "request_idx": 4
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n只输出整数：1 KiB等于多少字节？<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "logprobs": [
+                [
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -0.1173805370926857,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            52
+                        ],
+                        "logprob": -2.6955056190490723,
+                        "token": "4",
+                        "token_id": 19
+                    },
+                    {
+                        "bytes": [
+                            56
+                        ],
+                        "logprob": -3.6330056190490723,
+                        "token": "8",
+                        "token_id": 23
+                    },
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -5.429880619049072,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            57
+                        ],
+                        "logprob": -6.414255619049072,
+                        "token": "9",
+                        "token_id": 24
+                    },
+                    {
+                        "bytes": [
+                            54
+                        ],
+                        "logprob": -6.648630619049072,
+                        "token": "6",
+                        "token_id": 21
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -6.789255619049072,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            53
+                        ],
+                        "logprob": -6.976755619049072,
+                        "token": "5",
+                        "token_id": 20
+                    },
+                    {
+                        "bytes": [
+                            96,
+                            96,
+                            96
+                        ],
+                        "logprob": -7.258005619049072,
+                        "token": "```",
+                        "token_id": 73594
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            173,
+                            151
+                        ],
+                        "logprob": -7.758005619049072,
+                        "token": "字",
+                        "token_id": 18600
+                    }
+                ],
+                [
+                    {
+                        "bytes": [
+                            32,
+                            75,
+                            105
+                        ],
+                        "logprob": -0.4895174503326416,
+                        "token": " Ki",
+                        "token_id": 29458
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -1.1145174503326416,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            75,
+                            105
+                        ],
+                        "logprob": -4.1457672119140625,
+                        "token": "Ki",
+                        "token_id": 72572
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            173,
+                            151
+                        ],
+                        "logprob": -4.6301422119140625,
+                        "token": "字",
+                        "token_id": 18600
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            75,
+                            66
+                        ],
+                        "logprob": -4.6770172119140625,
+                        "token": " KB",
+                        "token_id": 25016
+                    },
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -6.0832672119140625,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -6.1926422119140625,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            75,
+                            66
+                        ],
+                        "logprob": -6.6301422119140625,
+                        "token": "KB",
+                        "token_id": 29862
+                    },
+                    {
+                        "bytes": [
+                            44
+                        ],
+                        "logprob": -6.7551422119140625,
+                        "token": ",",
+                        "token_id": 11
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            229,
+                            173,
+                            151
+                        ],
+                        "logprob": -6.8020172119140625,
+                        "token": " 字",
+                        "token_id": 73312
+                    }
+                ],
+                [
+                    {
+                        "bytes": [
+                            66
+                        ],
+                        "logprob": -4.143808109802194e-05,
+                        "token": "B",
+                        "token_id": 33
+                    },
+                    {
+                        "bytes": [
+                            61
+                        ],
+                        "logprob": -11.890666007995605,
+                        "token": "=",
+                        "token_id": 28
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            61
+                        ],
+                        "logprob": -12.015666007995605,
+                        "token": " =",
+                        "token_id": 284
+                    },
+                    {
+                        "bytes": [
+                            77
+                        ],
+                        "logprob": -12.437541007995605,
+                        "token": "M",
+                        "token_id": 44
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            173,
+                            151
+                        ],
+                        "logprob": -12.562541007995605,
+                        "token": "字",
+                        "token_id": 18600
+                    },
+                    {
+                        "bytes": [
+                            66,
+                            121,
+                            116,
+                            101
+                        ],
+                        "logprob": -13.000041007995605,
+                        "token": "Byte",
+                        "token_id": 7153
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            66
+                        ],
+                        "logprob": -13.281291007995605,
+                        "token": " B",
+                        "token_id": 425
+                    },
+                    {
+                        "bytes": [
+                            65
+                        ],
+                        "logprob": -13.468791007995605,
+                        "token": "A",
+                        "token_id": 32
+                    },
+                    {
+                        "bytes": [
+                            231,
+                            173,
+                            137,
+                            228,
+                            186,
+                            142
+                        ],
+                        "logprob": -13.578166007995605,
+                        "token": "等于",
+                        "token_id": 107106
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            66,
+                            121,
+                            116,
+                            101
+                        ],
+                        "logprob": -13.906291007995605,
+                        "token": " Byte",
+                        "token_id": 10906
+                    }
+                ],
+                [
+                    {
+                        "bytes": [
+                            231,
+                            173,
+                            137,
+                            228,
+                            186,
+                            142
+                        ],
+                        "logprob": -0.33952850103378296,
+                        "token": "等于",
+                        "token_id": 107106
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            61
+                        ],
+                        "logprob": -1.7770285606384277,
+                        "token": " =",
+                        "token_id": 284
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            231
+                        ],
+                        "logprob": -2.4176535606384277,
+                        "token": " �",
+                        "token_id": 10236
+                    },
+                    {
+                        "bytes": [
+                            61
+                        ],
+                        "logprob": -4.933278560638428,
+                        "token": "=",
+                        "token_id": 28
+                    },
+                    {
+                        "bytes": [
+                            239,
+                            188,
+                            136
+                        ],
+                        "logprob": -4.948903560638428,
+                        "token": "（",
+                        "token_id": 9909
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            40
+                        ],
+                        "logprob": -5.386403560638428,
+                        "token": " (",
+                        "token_id": 320
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            229,
+                            141
+                        ],
+                        "logprob": -6.761403560638428,
+                        "token": " ��",
+                        "token_id": 66521
+                    },
+                    {
+                        "bytes": [
+                            231,
+                            173,
+                            137
+                        ],
+                        "logprob": -6.855153560638428,
+                        "token": "等",
+                        "token_id": 49567
+                    },
+                    {
+                        "bytes": [
+                            40
+                        ],
+                        "logprob": -7.292653560638428,
+                        "token": "(",
+                        "token_id": 7
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            229,
+                            176
+                        ],
+                        "logprob": -7.339528560638428,
+                        "token": " ��",
+                        "token_id": 58230
+                    }
+                ],
+                [
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -0.04061809927225113,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            32
+                        ],
+                        "logprob": -4.274992942810059,
+                        "token": " ",
+                        "token_id": 220
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            164,
+                            154,
+                            229,
+                            176,
+                            145
+                        ],
+                        "logprob": -4.431242942810059,
+                        "token": "多少",
+                        "token_id": 100430
+                    },
+                    {
+                        "bytes": [
+                            53
+                        ],
+                        "logprob": -5.915617942810059,
+                        "token": "5",
+                        "token_id": 20
+                    },
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -5.931242942810059,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            54
+                        ],
+                        "logprob": -6.290617942810059,
+                        "token": "6",
+                        "token_id": 21
+                    },
+                    {
+                        "bytes": [
+                            52
+                        ],
+                        "logprob": -6.306242942810059,
+                        "token": "4",
+                        "token_id": 19
+                    },
+                    {
+                        "bytes": [
+                            40
+                        ],
+                        "logprob": -7.056242942810059,
+                        "token": "(",
+                        "token_id": 7
+                    },
+                    {
+                        "bytes": [
+                            231,
+                            173,
+                            137,
+                            228,
+                            186,
+                            142
+                        ],
+                        "logprob": -7.071867942810059,
+                        "token": "等于",
+                        "token_id": 107106
+                    },
+                    {
+                        "bytes": [
+                            56
+                        ],
+                        "logprob": -7.493742942810059,
+                        "token": "8",
+                        "token_id": 23
+                    }
+                ],
+                [
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -0.009021054953336716,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            141,
+                            131
+                        ],
+                        "logprob": -5.368396282196045,
+                        "token": "千",
+                        "token_id": 99320
+                    },
+                    {
+                        "bytes": [
+                            44
+                        ],
+                        "logprob": -6.805896282196045,
+                        "token": ",",
+                        "token_id": 11
+                    },
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -7.368396282196045,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            42
+                        ],
+                        "logprob": -7.665271282196045,
+                        "token": "*",
+                        "token_id": 9
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            75,
+                            105
+                        ],
+                        "logprob": -7.946521282196045,
+                        "token": " Ki",
+                        "token_id": 29458
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            42
+                        ],
+                        "logprob": -8.649645805358887,
+                        "token": " *",
+                        "token_id": 353
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            173,
+                            151
+                        ],
+                        "logprob": -8.977770805358887,
+                        "token": "字",
+                        "token_id": 18600
+                    },
+                    {
+                        "bytes": [
+                            75,
+                            105
+                        ],
+                        "logprob": -9.040270805358887,
+                        "token": "Ki",
+                        "token_id": 72572
+                    },
+                    {
+                        "bytes": [
+                            32
+                        ],
+                        "logprob": -9.055895805358887,
+                        "token": " ",
+                        "token_id": 220
+                    }
+                ],
+                [
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -0.0009813627693802118,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -7.047856330871582,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            52
+                        ],
+                        "logprob": -9.344731330871582,
+                        "token": "4",
+                        "token_id": 19
+                    },
+                    {
+                        "bytes": [
+                            194,
+                            178
+                        ],
+                        "logprob": -11.594731330871582,
+                        "token": "²",
+                        "token_id": 29456
+                    },
+                    {
+                        "bytes": [
+                            231,
+                            154,
+                            132
+                        ],
+                        "logprob": -12.219731330871582,
+                        "token": "的",
+                        "token_id": 9370
+                    },
+                    {
+                        "bytes": [
+                            94
+                        ],
+                        "logprob": -12.875981330871582,
+                        "token": "^",
+                        "token_id": 61
+                    },
+                    {
+                        "bytes": [
+                            42,
+                            42
+                        ],
+                        "logprob": -13.985356330871582,
+                        "token": "**",
+                        "token_id": 334
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -14.063481330871582,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            55
+                        ],
+                        "logprob": -14.204106330871582,
+                        "token": "7",
+                        "token_id": 22
+                    },
+                    {
+                        "bytes": [
+                            32
+                        ],
+                        "logprob": -14.547856330871582,
+                        "token": " ",
+                        "token_id": 220
+                    }
+                ],
+                [
+                    {
+                        "bytes": [
+                            52
+                        ],
+                        "logprob": -2.8802491215174086e-05,
+                        "token": "4",
+                        "token_id": 19
+                    },
+                    {
+                        "bytes": [
+                            53
+                        ],
+                        "logprob": -11.578153610229492,
+                        "token": "5",
+                        "token_id": 20
+                    },
+                    {
+                        "bytes": [
+                            54
+                        ],
+                        "logprob": -11.859403610229492,
+                        "token": "6",
+                        "token_id": 21
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -12.671903610229492,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            51
+                        ],
+                        "logprob": -13.031278610229492,
+                        "token": "3",
+                        "token_id": 18
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            173,
+                            151
+                        ],
+                        "logprob": -13.140653610229492,
+                        "token": "字",
+                        "token_id": 18600
+                    },
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -13.531278610229492,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            56
+                        ],
+                        "logprob": -13.609403610229492,
+                        "token": "8",
+                        "token_id": 23
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -13.843778610229492,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            98,
+                            121,
+                            116,
+                            101,
+                            115
+                        ],
+                        "logprob": -14.484403610229492,
+                        "token": " bytes",
+                        "token_id": 5820
+                    }
+                ],
+                [
+                    {
+                        "bytes": [
+                            229,
+                            173,
+                            151
+                        ],
+                        "logprob": -0.035936061292886734,
+                        "token": "字",
+                        "token_id": 18600
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            229,
+                            173,
+                            151
+                        ],
+                        "logprob": -3.410936117172241,
+                        "token": " 字",
+                        "token_id": 73312
+                    },
+                    {
+                        "bytes": [
+                            228,
+                            184,
+                            170
+                        ],
+                        "logprob": -7.239060878753662,
+                        "token": "个",
+                        "token_id": 18947
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            66
+                        ],
+                        "logprob": -7.645310878753662,
+                        "token": " B",
+                        "token_id": 425
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            98,
+                            121,
+                            116,
+                            101,
+                            115
+                        ],
+                        "logprob": -8.23906135559082,
+                        "token": " bytes",
+                        "token_id": 5820
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            66,
+                            121,
+                            116,
+                            101
+                        ],
+                        "logprob": -8.44218635559082,
+                        "token": " Byte",
+                        "token_id": 10906
+                    },
+                    {
+                        "bytes": [
+                            66
+                        ],
+                        "logprob": -8.78593635559082,
+                        "token": "B",
+                        "token_id": 33
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            66,
+                            121,
+                            116,
+                            101,
+                            115
+                        ],
+                        "logprob": -9.16093635559082,
+                        "token": " Bytes",
+                        "token_id": 30024
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            98,
+                            121,
+                            116,
+                            101
+                        ],
+                        "logprob": -9.52031135559082,
+                        "token": " byte",
+                        "token_id": 4922
+                    },
+                    {
+                        "bytes": [
+                            66,
+                            121,
+                            116,
+                            101,
+                            115
+                        ],
+                        "logprob": -9.89531135559082,
+                        "token": "Bytes",
+                        "token_id": 7078
+                    }
+                ],
+                [
+                    {
+                        "bytes": [
+                            232,
+                            138,
+                            130
+                        ],
+                        "logprob": -7.195421494543552e-05,
+                        "token": "节",
+                        "token_id": 55502
+                    },
+                    {
+                        "bytes": [
+                            232,
+                            138
+                        ],
+                        "logprob": -9.71882152557373,
+                        "token": "��",
+                        "token_id": 44851
+                    },
+                    {
+                        "bytes": [
+                            232,
+                            138,
+                            130,
+                            232,
+                            131,
+                            189
+                        ],
+                        "logprob": -11.67194652557373,
+                        "token": "节能",
+                        "token_id": 101487
+                    },
+                    {
+                        "bytes": [
+                            231,
+                            175,
+                            128
+                        ],
+                        "logprob": -13.46882152557373,
+                        "token": "節",
+                        "token_id": 105548
+                    },
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            130
+                        ],
+                        "logprob": -13.89069652557373,
+                        "token": "。",
+                        "token_id": 1773
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            173,
+                            151
+                        ],
+                        "logprob": -16.484447479248047,
+                        "token": "字",
+                        "token_id": 18600
+                    },
+                    {
+                        "bytes": [
+                            232,
+                            138,
+                            130,
+                            231,
+                            186,
+                            166
+                        ],
+                        "logprob": -16.906322479248047,
+                        "token": "节约",
+                        "token_id": 105455
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            232
+                        ],
+                        "logprob": -17.156322479248047,
+                        "token": " �",
+                        "token_id": 8908
+                    },
+                    {
+                        "bytes": [
+                            231,
+                            167,
+                            146
+                        ],
+                        "logprob": -17.234447479248047,
+                        "token": "秒",
+                        "token_id": 45918
+                    },
+                    {
+                        "bytes": [
+                            239,
+                            188,
+                            136
+                        ],
+                        "logprob": -17.453197479248047,
+                        "token": "（",
+                        "token_id": 9909
+                    }
+                ],
+                [
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            130
+                        ],
+                        "logprob": -0.0548316165804863,
+                        "token": "。",
+                        "token_id": 1773
+                    },
+                    {
+                        "bytes": [],
+                        "logprob": -3.1485815048217773,
+                        "token": "",
+                        "token_id": 151645
+                    },
+                    {
+                        "bytes": [
+                            239,
+                            188,
+                            136
+                        ],
+                        "logprob": -5.304831504821777,
+                        "token": "（",
+                        "token_id": 9909
+                    },
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            130,
+                            10,
+                            10
+                        ],
+                        "logprob": -5.992331504821777,
+                        "token": "。\n\n",
+                        "token_id": 3407
+                    },
+                    {
+                        "bytes": [
+                            239,
+                            188,
+                            140
+                        ],
+                        "logprob": -6.461081504821777,
+                        "token": "，",
+                        "token_id": 3837
+                    },
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            130,
+                            10
+                        ],
+                        "logprob": -7.617331504821777,
+                        "token": "。\n",
+                        "token_id": 8997
+                    },
+                    {
+                        "bytes": [
+                            230,
+                            136,
+                            150
+                        ],
+                        "logprob": -8.523581504821777,
+                        "token": "或",
+                        "token_id": 57191
+                    },
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            130,
+                            239,
+                            188,
+                            136
+                        ],
+                        "logprob": -9.039206504821777,
+                        "token": "。（",
+                        "token_id": 58359
+                    },
+                    {
+                        "bytes": [
+                            231,
+                            154,
+                            132
+                        ],
+                        "logprob": -9.086081504821777,
+                        "token": "的",
+                        "token_id": 9370
+                    },
+                    {
+                        "bytes": [
+                            40
+                        ],
+                        "logprob": -9.695456504821777,
+                        "token": "(",
+                        "token_id": 7
+                    }
+                ],
+                [
+                    {
+                        "bytes": [],
+                        "logprob": -0.00025073037249967456,
+                        "token": "",
+                        "token_id": 151645
+                    },
+                    {
+                        "bytes": [
+                            230,
+                            137,
+                            128,
+                            228,
+                            187,
+                            165
+                        ],
+                        "logprob": -10.859625816345215,
+                        "token": "所以",
+                        "token_id": 99999
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -10.984625816345215,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            156,
+                            168
+                        ],
+                        "logprob": -11.062750816345215,
+                        "token": "在",
+                        "token_id": 18493
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            155,
+                            160,
+                            230,
+                            173,
+                            164
+                        ],
+                        "logprob": -11.172125816345215,
+                        "token": "因此",
+                        "token_id": 101886
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            141,
+                            179
+                        ],
+                        "logprob": -11.437750816345215,
+                        "token": "即",
+                        "token_id": 91676
+                    },
+                    {
+                        "bytes": [
+                            230,
+                            179,
+                            168,
+                            230,
+                            132,
+                            143
+                        ],
+                        "logprob": -11.437750816345215,
+                        "token": "注意",
+                        "token_id": 60533
+                    },
+                    {
+                        "bytes": [
+                            232,
+                            175,
+                            183,
+                            230,
+                            179,
+                            168,
+                            230,
+                            132,
+                            143
+                        ],
+                        "logprob": -11.515875816345215,
+                        "token": "请注意",
+                        "token_id": 118271
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            155,
+                            160,
+                            228,
+                            184,
+                            186
+                        ],
+                        "logprob": -11.672125816345215,
+                        "token": "因为",
+                        "token_id": 99519
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            133,
+                            182,
+                            228,
+                            184,
+                            173
+                        ],
+                        "logprob": -11.812750816345215,
+                        "token": "其中",
+                        "token_id": 90919
+                    }
+                ]
+            ],
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "只输出整数：1 KiB等于多少字节？",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "1 KiB等于1024字节。",
+            "request_idx": 5
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n只输出整数：Python中len([1,2,3,4])的结果。<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "logprobs": [
+                [
+                    {
+                        "bytes": [
+                            52
+                        ],
+                        "logprob": -0.24775166809558868,
+                        "token": "4",
+                        "token_id": 19
+                    },
+                    {
+                        "bytes": [
+                            53
+                        ],
+                        "logprob": -2.8258767127990723,
+                        "token": "5",
+                        "token_id": 20
+                    },
+                    {
+                        "bytes": [
+                            108,
+                            101,
+                            110
+                        ],
+                        "logprob": -2.8415017127990723,
+                        "token": "len",
+                        "token_id": 2892
+                    },
+                    {
+                        "bytes": [
+                            96,
+                            96,
+                            96
+                        ],
+                        "logprob": -3.7633767127990723,
+                        "token": "```",
+                        "token_id": 73594
+                    },
+                    {
+                        "bytes": [
+                            96
+                        ],
+                        "logprob": -4.169626712799072,
+                        "token": "`",
+                        "token_id": 63
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -4.294626712799072,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            84,
+                            104,
+                            101
+                        ],
+                        "logprob": -5.482126712799072,
+                        "token": "The",
+                        "token_id": 785
+                    },
+                    {
+                        "bytes": [
+                            51
+                        ],
+                        "logprob": -5.560251712799072,
+                        "token": "3",
+                        "token_id": 18
+                    },
+                    {
+                        "bytes": [
+                            96,
+                            96
+                        ],
+                        "logprob": -5.716501712799072,
+                        "token": "``",
+                        "token_id": 13874
+                    },
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -5.982126712799072,
+                        "token": "2",
+                        "token_id": 17
+                    }
+                ],
+                [
+                    {
+                        "bytes": [],
+                        "logprob": -0.0011224760673940182,
+                        "token": "",
+                        "token_id": 151645
+                    },
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            130
+                        ],
+                        "logprob": -8.09487247467041,
+                        "token": "。",
+                        "token_id": 1773
+                    },
+                    {
+                        "bytes": [
+                            46
+                        ],
+                        "logprob": -8.42299747467041,
+                        "token": ".",
+                        "token_id": 13
+                    },
+                    {
+                        "bytes": [
+                            10,
+                            10
+                        ],
+                        "logprob": -8.46987247467041,
+                        "token": "\n\n",
+                        "token_id": 271
+                    },
+                    {
+                        "bytes": [
+                            10
+                        ],
+                        "logprob": -9.20424747467041,
+                        "token": "\n",
+                        "token_id": 198
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            40
+                        ],
+                        "logprob": -10.62612247467041,
+                        "token": " (",
+                        "token_id": 320
+                    },
+                    {
+                        "bytes": [
+                            32
+                        ],
+                        "logprob": -10.64174747467041,
+                        "token": " ",
+                        "token_id": 220
+                    },
+                    {
+                        "bytes": [
+                            230,
+                            136,
+                            150
+                        ],
+                        "logprob": -10.76674747467041,
+                        "token": "或",
+                        "token_id": 57191
+                    },
+                    {
+                        "bytes": [
+                            239,
+                            188,
+                            136
+                        ],
+                        "logprob": -11.07924747467041,
+                        "token": "（",
+                        "token_id": 9909
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            32
+                        ],
+                        "logprob": -11.36049747467041,
+                        "token": "  ",
+                        "token_id": 256
+                    }
+                ]
+            ],
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "只输出整数：Python中len([1,2,3,4])的结果。",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "4",
+            "request_idx": 6
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n只输出整数：Python中7%3的结果。<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "logprobs": [
+                [
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -0.8871603608131409,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -0.9809103608131409,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            55
+                        ],
+                        "logprob": -2.746535301208496,
+                        "token": "7",
+                        "token_id": 22
+                    },
+                    {
+                        "bytes": [
+                            53
+                        ],
+                        "logprob": -3.918410301208496,
+                        "token": "5",
+                        "token_id": 20
+                    },
+                    {
+                        "bytes": [
+                            51
+                        ],
+                        "logprob": -3.965285301208496,
+                        "token": "3",
+                        "token_id": 18
+                    },
+                    {
+                        "bytes": [
+                            52
+                        ],
+                        "logprob": -4.121535301208496,
+                        "token": "4",
+                        "token_id": 19
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -4.293410301208496,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            80,
+                            121,
+                            116,
+                            104,
+                            111,
+                            110
+                        ],
+                        "logprob": -4.434035301208496,
+                        "token": "Python",
+                        "token_id": 30280
+                    },
+                    {
+                        "bytes": [
+                            45
+                        ],
+                        "logprob": -4.777785301208496,
+                        "token": "-",
+                        "token_id": 12
+                    },
+                    {
+                        "bytes": [
+                            54
+                        ],
+                        "logprob": -5.371535301208496,
+                        "token": "6",
+                        "token_id": 21
+                    }
+                ],
+                [
+                    {
+                        "bytes": [],
+                        "logprob": -0.002323437249287963,
+                        "token": "",
+                        "token_id": 151645
+                    },
+                    {
+                        "bytes": [
+                            46
+                        ],
+                        "logprob": -6.611698627471924,
+                        "token": ".",
+                        "token_id": 13
+                    },
+                    {
+                        "bytes": [
+                            37
+                        ],
+                        "logprob": -7.971073627471924,
+                        "token": "%",
+                        "token_id": 4
+                    },
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            130
+                        ],
+                        "logprob": -8.439823150634766,
+                        "token": "。",
+                        "token_id": 1773
+                    },
+                    {
+                        "bytes": [
+                            10
+                        ],
+                        "logprob": -9.752323150634766,
+                        "token": "\n",
+                        "token_id": 198
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            230,
+                            152,
+                            175
+                        ],
+                        "logprob": -10.283573150634766,
+                        "token": " 是",
+                        "token_id": 54851
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -10.392948150634766,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            10,
+                            10
+                        ],
+                        "logprob": -10.517948150634766,
+                        "token": "\n\n",
+                        "token_id": 271
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -11.017948150634766,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            239,
+                            188,
+                            136
+                        ],
+                        "logprob": -11.064823150634766,
+                        "token": "（",
+                        "token_id": 9909
+                    }
+                ]
+            ],
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "只输出整数：Python中7%3的结果。",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "2",
+            "request_idx": 7
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n哪个是偶数？A.3 B.8 C.11。仅输出选项字母。<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "logprobs": [
+                [
+                    {
+                        "bytes": [
+                            66
+                        ],
+                        "logprob": -0.016592957079410553,
+                        "token": "B",
+                        "token_id": 33
+                    },
+                    {
+                        "bytes": [
+                            67
+                        ],
+                        "logprob": -4.922842979431152,
+                        "token": "C",
+                        "token_id": 34
+                    },
+                    {
+                        "bytes": [
+                            65
+                        ],
+                        "logprob": -5.485342979431152,
+                        "token": "A",
+                        "token_id": 32
+                    },
+                    {
+                        "bytes": [
+                            231,
+                            173,
+                            148,
+                            230,
+                            161,
+                            136
+                        ],
+                        "logprob": -6.735342979431152,
+                        "token": "答案",
+                        "token_id": 102349
+                    },
+                    {
+                        "bytes": [
+                            56
+                        ],
+                        "logprob": -7.141592979431152,
+                        "token": "8",
+                        "token_id": 23
+                    },
+                    {
+                        "bytes": [
+                            233,
+                            128,
+                            137,
+                            233,
+                            161,
+                            185
+                        ],
+                        "logprob": -7.407217979431152,
+                        "token": "选项",
+                        "token_id": 109487
+                    },
+                    {
+                        "bytes": [
+                            68
+                        ],
+                        "logprob": -8.766592979431152,
+                        "token": "D",
+                        "token_id": 35
+                    },
+                    {
+                        "bytes": [
+                            230,
+                            173,
+                            163,
+                            231,
+                            161,
+                            174
+                        ],
+                        "logprob": -8.829092979431152,
+                        "token": "正确",
+                        "token_id": 88991
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            147,
+                            170,
+                            228,
+                            184,
+                            170
+                        ],
+                        "logprob": -9.110342979431152,
+                        "token": "哪个",
+                        "token_id": 104673
+                    },
+                    {
+                        "bytes": [
+                            230,
+                            160,
+                            185,
+                            230,
+                            141,
+                            174
+                        ],
+                        "logprob": -9.157217979431152,
+                        "token": "根据",
+                        "token_id": 100345
+                    }
+                ],
+                [
+                    {
+                        "bytes": [],
+                        "logprob": -0.12184255570173264,
+                        "token": "",
+                        "token_id": 151645
+                    },
+                    {
+                        "bytes": [
+                            46
+                        ],
+                        "logprob": -2.168717622756958,
+                        "token": ".",
+                        "token_id": 13
+                    },
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            130
+                        ],
+                        "logprob": -8.387467384338379,
+                        "token": "。",
+                        "token_id": 1773
+                    },
+                    {
+                        "bytes": [
+                            239,
+                            188,
+                            142
+                        ],
+                        "logprob": -10.074967384338379,
+                        "token": "．",
+                        "token_id": 58883
+                    },
+                    {
+                        "bytes": [
+                            10
+                        ],
+                        "logprob": -11.809342384338379,
+                        "token": "\n",
+                        "token_id": 198
+                    },
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            129
+                        ],
+                        "logprob": -11.918717384338379,
+                        "token": "、",
+                        "token_id": 5373
+                    },
+                    {
+                        "bytes": [
+                            32
+                        ],
+                        "logprob": -12.012467384338379,
+                        "token": " ",
+                        "token_id": 220
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            32
+                        ],
+                        "logprob": -12.184342384338379,
+                        "token": "  ",
+                        "token_id": 256
+                    },
+                    {
+                        "bytes": [
+                            44
+                        ],
+                        "logprob": -12.356217384338379,
+                        "token": ",",
+                        "token_id": 11
+                    },
+                    {
+                        "bytes": [
+                            46,
+                            10
+                        ],
+                        "logprob": -12.403092384338379,
+                        "token": ".\n",
+                        "token_id": 624
+                    }
+                ]
+            ],
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "哪个是偶数？A.3 B.8 C.11。仅输出选项字母。",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "B",
+            "request_idx": 8
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n若A>B且B>C，A是否大于C？只输出YES或NO。<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "logprobs": [
+                [
+                    {
+                        "bytes": [
+                            89,
+                            69,
+                            83
+                        ],
+                        "logprob": -0.15566152334213257,
+                        "token": "YES",
+                        "token_id": 14004
+                    },
+                    {
+                        "bytes": [
+                            78,
+                            79
+                        ],
+                        "logprob": -2.0775365829467773,
+                        "token": "NO",
+                        "token_id": 8996
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            166,
+                            130,
+                            230,
+                            158,
+                            156
+                        ],
+                        "logprob": -6.186911582946777,
+                        "token": "如果",
+                        "token_id": 62244
+                    },
+                    {
+                        "bytes": [
+                            230,
+                            152,
+                            175
+                        ],
+                        "logprob": -6.202536582946777,
+                        "token": "是",
+                        "token_id": 20412
+                    },
+                    {
+                        "bytes": [
+                            89,
+                            101,
+                            115
+                        ],
+                        "logprob": -6.327536582946777,
+                        "token": "Yes",
+                        "token_id": 9454
+                    },
+                    {
+                        "bytes": [
+                            230,
+                            160,
+                            185,
+                            230,
+                            141,
+                            174
+                        ],
+                        "logprob": -6.374411582946777,
+                        "token": "根据",
+                        "token_id": 100345
+                    },
+                    {
+                        "bytes": [
+                            232,
+                            139,
+                            165
+                        ],
+                        "logprob": -6.640036582946777,
+                        "token": "若",
+                        "token_id": 100155
+                    },
+                    {
+                        "bytes": [
+                            121,
+                            101,
+                            115
+                        ],
+                        "logprob": -7.858786582946777,
+                        "token": "yes",
+                        "token_id": 9693
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            156,
+                            168
+                        ],
+                        "logprob": -7.952536582946777,
+                        "token": "在",
+                        "token_id": 18493
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            89,
+                            69,
+                            83
+                        ],
+                        "logprob": -8.155661582946777,
+                        "token": " YES",
+                        "token_id": 14080
+                    }
+                ],
+                [
+                    {
+                        "bytes": [],
+                        "logprob": -0.05054565146565437,
+                        "token": "",
+                        "token_id": 151645
+                    },
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            130
+                        ],
+                        "logprob": -3.1286706924438477,
+                        "token": "。",
+                        "token_id": 1773
+                    },
+                    {
+                        "bytes": [
+                            10,
+                            10
+                        ],
+                        "logprob": -5.738045692443848,
+                        "token": "\n\n",
+                        "token_id": 271
+                    },
+                    {
+                        "bytes": [
+                            46
+                        ],
+                        "logprob": -7.191170692443848,
+                        "token": ".",
+                        "token_id": 13
+                    },
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            130,
+                            10,
+                            10
+                        ],
+                        "logprob": -7.519295692443848,
+                        "token": "。\n\n",
+                        "token_id": 3407
+                    },
+                    {
+                        "bytes": [
+                            239,
+                            188,
+                            140
+                        ],
+                        "logprob": -8.191170692443848,
+                        "token": "，",
+                        "token_id": 3837
+                    },
+                    {
+                        "bytes": [
+                            10
+                        ],
+                        "logprob": -8.956795692443848,
+                        "token": "\n",
+                        "token_id": 198
+                    },
+                    {
+                        "bytes": [
+                            230,
+                            136,
+                            150
+                        ],
+                        "logprob": -9.081795692443848,
+                        "token": "或",
+                        "token_id": 57191
+                    },
+                    {
+                        "bytes": [
+                            239,
+                            188,
+                            155
+                        ],
+                        "logprob": -9.659920692443848,
+                        "token": "；",
+                        "token_id": 24968
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            10,
+                            10
+                        ],
+                        "logprob": -9.909920692443848,
+                        "token": " \n\n",
+                        "token_id": 4710
+                    }
+                ]
+            ],
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "若A>B且B>C，A是否大于C？只输出YES或NO。",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "YES",
+            "request_idx": 9
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n只输出整数：5、2、9、1中最小的数。<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "logprobs": [
+                [
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -0.29079654812812805,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -2.4314215183258057,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            53
+                        ],
+                        "logprob": -2.8064215183258057,
+                        "token": "5",
+                        "token_id": 20
+                    },
+                    {
+                        "bytes": [
+                            232,
+                            191,
+                            153,
+                            228,
+                            184,
+                            170
+                        ],
+                        "logprob": -3.8220465183258057,
+                        "token": "这个",
+                        "token_id": 99487
+                    },
+                    {
+                        "bytes": [
+                            230,
+                            156,
+                            128,
+                            229,
+                            176,
+                            143
+                        ],
+                        "logprob": -3.9001715183258057,
+                        "token": "最小",
+                        "token_id": 108801
+                    },
+                    {
+                        "bytes": [
+                            232,
+                            191,
+                            153,
+                            228,
+                            186,
+                            155
+                        ],
+                        "logprob": -4.775171756744385,
+                        "token": "这些",
+                        "token_id": 100001
+                    },
+                    {
+                        "bytes": [
+                            232,
+                            191,
+                            153
+                        ],
+                        "logprob": -4.868921756744385,
+                        "token": "这",
+                        "token_id": 43288
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            133,
+                            182,
+                            228,
+                            184,
+                            173
+                        ],
+                        "logprob": -5.493921756744385,
+                        "token": "其中",
+                        "token_id": 90919
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            156,
+                            168,
+                            232,
+                            191,
+                            153,
+                            228,
+                            184,
+                            170
+                        ],
+                        "logprob": -5.790796756744385,
+                        "token": "在这个",
+                        "token_id": 104596
+                    },
+                    {
+                        "bytes": [
+                            57
+                        ],
+                        "logprob": -6.056421756744385,
+                        "token": "9",
+                        "token_id": 24
+                    }
+                ],
+                [
+                    {
+                        "bytes": [],
+                        "logprob": -0.002812363440170884,
+                        "token": "",
+                        "token_id": 151645
+                    },
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            130
+                        ],
+                        "logprob": -6.409062385559082,
+                        "token": "。",
+                        "token_id": 1773
+                    },
+                    {
+                        "bytes": [
+                            46
+                        ],
+                        "logprob": -7.424687385559082,
+                        "token": ".",
+                        "token_id": 13
+                    },
+                    {
+                        "bytes": [
+                            10,
+                            10
+                        ],
+                        "logprob": -8.893437385559082,
+                        "token": "\n\n",
+                        "token_id": 271
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            230,
+                            152,
+                            175
+                        ],
+                        "logprob": -9.049687385559082,
+                        "token": " 是",
+                        "token_id": 54851
+                    },
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            129
+                        ],
+                        "logprob": -10.534062385559082,
+                        "token": "、",
+                        "token_id": 5373
+                    },
+                    {
+                        "bytes": [
+                            230,
+                            152,
+                            175
+                        ],
+                        "logprob": -10.565312385559082,
+                        "token": "是",
+                        "token_id": 20412
+                    },
+                    {
+                        "bytes": [
+                            32
+                        ],
+                        "logprob": -10.737187385559082,
+                        "token": " ",
+                        "token_id": 220
+                    },
+                    {
+                        "bytes": [
+                            10
+                        ],
+                        "logprob": -11.096562385559082,
+                        "token": "\n",
+                        "token_id": 198
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -11.315312385559082,
+                        "token": "0",
+                        "token_id": 15
+                    }
+                ]
+            ],
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "只输出整数：5、2、9、1中最小的数。",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "1",
+            "request_idx": 10
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n只输出整数：边长6厘米的正方形面积是多少平方厘米？<|im_end|>\n<|im_start|>assistant\n",
+            "formatted_system_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n",
+            "logprobs": [
+                [
+                    {
+                        "bytes": [
+                            51
+                        ],
+                        "logprob": -0.19940827786922455,
+                        "token": "3",
+                        "token_id": 18
+                    },
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -2.6681582927703857,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            49
+                        ],
+                        "logprob": -3.6056582927703857,
+                        "token": "1",
+                        "token_id": 16
+                    },
+                    {
+                        "bytes": [
+                            233,
+                            157,
+                            162,
+                            231,
+                            167,
+                            175
+                        ],
+                        "logprob": -4.824408054351807,
+                        "token": "面积",
+                        "token_id": 100210
+                    },
+                    {
+                        "bytes": [
+                            36,
+                            36
+                        ],
+                        "logprob": -5.215033054351807,
+                        "token": "$$",
+                        "token_id": 14085
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -5.558783054351807,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            52
+                        ],
+                        "logprob": -5.699408054351807,
+                        "token": "4",
+                        "token_id": 19
+                    },
+                    {
+                        "bytes": [
+                            231,
+                            173,
+                            148,
+                            230,
+                            161,
+                            136
+                        ],
+                        "logprob": -5.761908054351807,
+                        "token": "答案",
+                        "token_id": 102349
+                    },
+                    {
+                        "bytes": [
+                            54
+                        ],
+                        "logprob": -5.808783054351807,
+                        "token": "6",
+                        "token_id": 21
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            174,
+                            140,
+                            229,
+                            133,
+                            168
+                        ],
+                        "logprob": -5.949408054351807,
+                        "token": "完全",
+                        "token_id": 100372
+                    }
+                ],
+                [
+                    {
+                        "bytes": [
+                            54
+                        ],
+                        "logprob": -0.0003364158037584275,
+                        "token": "6",
+                        "token_id": 21
+                    },
+                    {
+                        "bytes": [
+                            53
+                        ],
+                        "logprob": -9.062836647033691,
+                        "token": "5",
+                        "token_id": 20
+                    },
+                    {
+                        "bytes": [
+                            50
+                        ],
+                        "logprob": -10.109711647033691,
+                        "token": "2",
+                        "token_id": 17
+                    },
+                    {
+                        "bytes": [
+                            46
+                        ],
+                        "logprob": -10.234711647033691,
+                        "token": ".",
+                        "token_id": 13
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -10.656586647033691,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            52
+                        ],
+                        "logprob": -10.828461647033691,
+                        "token": "4",
+                        "token_id": 19
+                    },
+                    {
+                        "bytes": [
+                            56
+                        ],
+                        "logprob": -10.875336647033691,
+                        "token": "8",
+                        "token_id": 23
+                    },
+                    {
+                        "bytes": [
+                            55
+                        ],
+                        "logprob": -11.015961647033691,
+                        "token": "7",
+                        "token_id": 22
+                    },
+                    {
+                        "bytes": [
+                            51
+                        ],
+                        "logprob": -11.140961647033691,
+                        "token": "3",
+                        "token_id": 18
+                    },
+                    {
+                        "bytes": [
+                            57
+                        ],
+                        "logprob": -11.578461647033691,
+                        "token": "9",
+                        "token_id": 24
+                    }
+                ],
+                [
+                    {
+                        "bytes": [],
+                        "logprob": -0.009857968427240849,
+                        "token": "",
+                        "token_id": 151645
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            185,
+                            179,
+                            230,
+                            150,
+                            185
+                        ],
+                        "logprob": -5.462983131408691,
+                        "token": "平方",
+                        "token_id": 100835
+                    },
+                    {
+                        "bytes": [
+                            229,
+                            142,
+                            152,
+                            231,
+                            177,
+                            179
+                        ],
+                        "logprob": -6.916108131408691,
+                        "token": "厘米",
+                        "token_id": 105887
+                    },
+                    {
+                        "bytes": [
+                            46
+                        ],
+                        "logprob": -7.056733131408691,
+                        "token": ".",
+                        "token_id": 13
+                    },
+                    {
+                        "bytes": [
+                            99,
+                            109
+                        ],
+                        "logprob": -7.400483131408691,
+                        "token": "cm",
+                        "token_id": 6226
+                    },
+                    {
+                        "bytes": [
+                            227,
+                            128,
+                            130
+                        ],
+                        "logprob": -7.416108131408691,
+                        "token": "。",
+                        "token_id": 1773
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            99,
+                            109
+                        ],
+                        "logprob": -7.931733131408691,
+                        "token": " cm",
+                        "token_id": 9961
+                    },
+                    {
+                        "bytes": [
+                            32,
+                            229,
+                            185
+                        ],
+                        "logprob": -8.291108131408691,
+                        "token": " ��",
+                        "token_id": 74577
+                    },
+                    {
+                        "bytes": [
+                            48
+                        ],
+                        "logprob": -8.931733131408691,
+                        "token": "0",
+                        "token_id": 15
+                    },
+                    {
+                        "bytes": [
+                            239,
+                            188,
+                            155
+                        ],
+                        "logprob": -9.166108131408691,
+                        "token": "；",
+                        "token_id": 24968
+                    }
+                ]
+            ],
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "只输出整数：边长6厘米的正方形面积是多少平方厘米？",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "36",
+            "request_idx": 11
+        }
+    ]
+}

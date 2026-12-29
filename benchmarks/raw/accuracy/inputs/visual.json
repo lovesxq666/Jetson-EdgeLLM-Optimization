@@ -1,0 +1,75 @@
+{
+  "batch_size": 1,
+  "temperature": 0.0,
+  "max_generate_length": 128,
+  "requests": [
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "image",
+              "image": "@UPSTREAM@/examples/multimodal/pics/giant_panda.jpeg"
+            },
+            {
+              "type": "text",
+              "text": "请描述图片中的动物及其周围环境。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "image",
+              "image": "@UPSTREAM@/examples/multimodal/pics/red_panda.jpeg"
+            },
+            {
+              "type": "text",
+              "text": "请用中文描述这张图片，包括动物种类、外观和周围环境。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "image",
+              "image": "@UPSTREAM@/examples/multimodal/pics/woman_and_dog.jpeg"
+            },
+            {
+              "type": "text",
+              "text": "请描述图片中的人物、动物及它们之间的关系。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "image",
+              "image": "@UPSTREAM@/examples/multimodal/pics/database_er.jpeg"
+            },
+            {
+              "type": "text",
+              "text": "请描述这张图展示的主要内容和结构。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

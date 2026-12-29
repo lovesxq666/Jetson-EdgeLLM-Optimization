@@ -1,0 +1,88 @@
+--- a/experimental/server/engine.py
++++ b/experimental/server/engine.py
+@@ -1939,11 +1939,11 @@
+                                 "text",
+                                 item.get("text", ""),
+                             ))
+-                    elif ct == "image":
++                    elif ct in ("image", "image_url"):
+                         contents_list.append(
+                             rt_module.MessageContent(
+                                 "image",
+-                                item.get("image", ""),
++                                item.get("image", "") if ct == "image" else "",
+                             ))
+                     elif ct in ("video", "video_url"):
+                         # Frames are decoded out-of-band by _load_image_buffers; the chat
+@@ -1985,6 +1985,8 @@
+     # non-video requests never touch the video family whitelist.
+     has_video = any(
+         item.get("type") in ("video", "video_url") for item in items)
++    if has_video and any(item.get("type") == "image_url" for item in items):
++        raise ValueError("Mixed video and Base64 image input is not supported")
+     family = video_family_fn() if has_video else "qwen"
+     if has_video and family == "nemotron":
+         # The C++ Nemotron video path handles exactly one video and no mixed-in
+@@ -2046,6 +2048,62 @@
+                 image = rt_module.load_image_from_path(path)
+                 image.do_resize = bool(item.get("do_resize", True))
+                 images.append(image)
++        elif itype == "image_url":
++            # OPEN_WEBUI_IMAGE_COMPAT
++            from .media_source import decode_base64_data_url
++
++            ref = item.get("image_url")
++            url = ref.get("url") if isinstance(ref, dict) else ref
++
++            if not isinstance(url, str) or not url.startswith("data:image/"):
++                raise ValueError("Only Base64 image data URLs are supported")
++
++            raw = decode_base64_data_url(
++                url, "image", strict=True,
++                max_bytes=10 * 1024 * 1024
++            )
++
++            # OPEN_WEBUI_AUTO_RESIZE
++            import io
++            import math
++            from PIL import Image, ImageOps
++
++            count = sum(
++                it.get("type") == "image_url" for it in items
++            )
++
++            if count > 8:
++                raise ValueError("At most 8 Base64 images per request")
++
++            max_side = int(560 / math.sqrt(max(1, count)))
++            max_side = max(112, max_side // 28 * 28)
++
++            with Image.open(io.BytesIO(raw)) as im:
++                if im.width * im.height > 25000000:
++                    raise ValueError("Image exceeds pixel limit")
++
++                original_size = im.size
++                im = ImageOps.exif_transpose(im).convert("RGB")
++
++                im.thumbnail(
++                    (max_side, max_side),
++                    getattr(Image, "Resampling", Image).LANCZOS
++                )
++
++                buf = io.BytesIO()
++                im.save(buf, format="PNG")
++
++                print(
++                    "[Image Resize]", original_size,
++                    "->", im.size, flush=True
++                )
++
++                raw = buf.getvalue()
++
++            image = rt_module.load_image_from_bytes(raw)
++            image.do_resize = bool(item.get("do_resize", True))
++            images.append(image)
++
+         elif itype in ("video", "video_url"):
+             from .video_sampling import MAX_DECODE_PIXELS, load_video_buffer
+             if pixel_budget is None:
