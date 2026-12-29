@@ -6,6 +6,16 @@
 
 This project is an engineering case study of deploying **Qwen2.5-VL-3B-Instruct-AWQ** on a 16 GB Jetson Orin NX and improving its batch-one decoding path. It includes the actual CUDA kernel variants and final dispatch source, a patch for TensorRT-Edge-LLM, reproducible benchmark helpers, measured results, and a local Open WebUI integration.
 
+## Live Demo
+
+### Text Generation
+
+![Text Generation](demo/text-chat.png)
+
+### Multimodal Understanding
+
+![Multimodal Understanding](demo/vision-chat.png)
+
 ## Highlights
 
 - **Profile-driven optimization:** Nsight Systems identified INT4 weight-only GEMV and the FP16 LM head as performance hotspots.
